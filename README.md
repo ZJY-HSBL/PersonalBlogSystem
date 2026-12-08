@@ -2,11 +2,11 @@
 
 ## 中文
 
-这是我在大一下学期，刚学完 Java 相关技术栈之后，为了练习 Java Web 开发而完成的一个项目。2026 年 10 月 21 日，我从电脑磁盘深处重新翻出了这个已经放了很久的项目。 然后脑子一抽把它整理出来上传到 GitHub，就当是给自己的学习经历存个档。我将这次上传作为仓库的第一个版本 v1.0.0。后续还会继续升级换代。
+大一下学期学完 Java 后做的 Java Web 博客项目。2026 年 10 月 21 日从旧电脑文件中翻出来，整理上传，算是给当时的学习经历留个档。
 
 ## English
 
-This is a project I completed in the second semester of my freshman year, shortly after learning Java and related technologies, to practice Java Web development. On October 21, 2026, I dug it out from the depths of my computer after leaving it untouched for a long time. On a whim, I tidied it up and uploaded it to GitHub as a record of my learning journey. I made this upload the repository's first version, v1.0.0. I'll continue to update it in future versions.
+A Java Web blog I built in my freshman year. I found the old project on October 21, 2026, and uploaded it as v1.0.0.
 
 ## 页面预览 / Page Previews
 
